@@ -1,0 +1,206 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4fbf6;
+}
+
+header {
+  background: rgba(0, 0, 0, 0.55) url("background.jpg") center/cover;
+  /*pour que l'image de fond soit centrée et couvre tout le header*/
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+header img {
+  width: 400px;
+  margin-bottom: 10px;
+}
+
+
+nav {
+  background: white;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+nav a {
+  color: #1b5e20;
+  margin: 10px 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+nav a:hover {
+  color: #4caf50;
+}
+nav a:active {
+  color: #177562e0;
+}
+
+
+section {
+  background: white;
+  margin: 30px auto;
+  padding: 30px;
+  width: 90%;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  text-align: center;
+  color: #1b5e20;
+  font-family: Verdana,Tahoma, sans-serif;
+  font-style: italic;
+}
+
+
+
+/*pour qu'il s'adapte à la taille de l'écran*/
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+
+
+/*les div de couleur verte */
+.divvert {
+  background: #e8f5e9;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.divvert:hover {
+  transform: scale(1.05);
+}
+
+.divvert img {
+  width: 70%;
+  border-radius: 10px;
+  height: 70%;
+}
+
+
+/*le tableau de la page contact*/
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,td {
+  border: 3px solid #072a0a;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background: #1b5e20;
+  color: white;
+}
+
+/*le formulaire de la page contact*/
+
+input,textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+input[type="submit"],input[type="reset"] {
+  background: #1b5e20;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+input[type="submit"]:hover,input[type="reset"]:hover {
+  background: #4caf50;
+
+}
+
+/*le pied de page*/
+
+footer {
+  background: #37663a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/*la location*/
+
+#map {
+  width: 100%;
+  border-radius: 12px;
+  
+}
+#map:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s;
+}
+
+
+/*les listes*/
+.liste {
+  background: #e9f7ef;
+  border-left: 6px solid #27ae60;
+  padding: 20px 25px;
+  margin: 25px auto;
+  width: 90%;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+/*les listes non ordonnées*/
+.liste ul {
+  list-style: inside;
+  list-style-type: circle;
+  padding: 0;
+  margin: 0;
+}
+
+.liste ul li {
+  position: relative;
+  padding-left: 30px;
+  margin: 12px 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #145a32;
+}
+
+
+/*les listes ordonnées*/
+.liste ol {
+  margin-left: 20px;
+}
+
+.liste ol li {
+  margin: 10px 0;
+  font-size: 16px;
+  font-weight: 500; 
+  color: #145a32;
+}
+
+.liste ul li:hover {
+  transform: translateX(6px);
+  transition-duration: 0.3s;
+  color: #1e8449; 
+}
